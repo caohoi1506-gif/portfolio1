@@ -1,0 +1,26 @@
+@import "theme.css";
+@import "header.css";
+@import "about-me.css";
+@import "skills.css";
+@import "footer.css";
+@import "projects.css";
+@import "whyme.css";
+
+
+
+*{
+    box-sizing: border-box;
+}
+:root{
+    font-size: var(--p-font-sze);
+    line-height: var(--p-line-height);
+    letter-spacing: var(--p-letter-spacing);
+    font-family: "Montserrat",sans-serif;
+    font-weight: 400;
+    font-style: normal;
+}
+.container{
+    margin: 0 auto;
+    max-width: 1536px ;
+    padding: 0 2rem;
+}
